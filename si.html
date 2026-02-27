@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    
+<head>
+    <!-- Encabezados de la informacion-->
+    <title>Panel Of Movies</title>
+    <meta charset="utf-8">
+</head>
+
+<body>
+
+    <h1>Movie control panel</h1>
+    <h3>User</h3>
+
+    <!-- FORMULARIO SIMPLE -->
+    <div>
+
+        <label for="inputName">Name</label>
+        <input type="text" id="inputName">
+
+        <br><br>
+
+        <label for="inputEmail">Email</label>
+        <input type="text" id="inputEmail">
+
+        <button id="btnForm" onclick="showUser()">Save User</button>
+
+        <p id="userInfo"></p>
+
+    </div>
+
+
+    <hr>
+
+
+    <!-- PANEL DE PELICULAS -->
+    <div>
+
+        <h2>List of Movies</h2>
+
+        <!-- CONTENEDOR DONDE JS INSERTARA LAS PELICULAS -->
+        <ul id="movie-container">
+
+            <li>Loading movies...</li>
+            
+
+        </ul>
+
+    </div>
+
+
+    <script src="no.js"></script>
+
+</body>
+
+</html>
